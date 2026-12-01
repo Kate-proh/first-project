@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  /*background-color: #fff;*/
+  background-color: brown;
+  position: relative;
+  width: 1100px;
+  /*height: 3028px;*/
+  font-family: Raleway, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+.header{
+
+}
+.main{
+
+}
+.cover{
+  background-image: "\images\lotus-flower.png";
+}
+.description{
+
+}
+.lots{
+  display: flex;
+}
+.about{
+
+}
+.footer{
+
+}
